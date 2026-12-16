@@ -203,9 +203,9 @@ export const INDUSTRIES: IndustryItem[] = [
       "We specialize in providing expert robotics automation services at laistung solutions, which enhance performance, reduce cost and increase overall productivity.",
     summary:
       "We offers turnkey robot-based automation systems across a diverse range of industries and applications.",
-    heroImage: "/img/industries/i13.jpg",
-    secondaryImage: "/img/industries/i23.jpg",
-    serviceCardImage: "/img/services/serv3.jpg",
+    heroImage: "/img/industries/yaskawa-motoman-line.jpg",
+    secondaryImage: "/img/industries/yaskawa-motoman-cell.jpg",
+    serviceCardImage: "/img/industries/yaskawa-motoman-cell.jpg",
     icon: "/img/icons/setting.svg",
     accentColor: "#6606CB",
     hereWeDoHeading: "Here’s What We Do",

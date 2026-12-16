@@ -77,21 +77,21 @@ const REFINERY_NODES = [
 const ROBOTIC_CELLS = [
   {
     code: "CELL-01",
-    title: "6-Axis Pick-and-Place & Palletizing",
-    image: "/img/industries/i13.jpg",
-    spec: "Conveyor-synchronized high-speed robotic handling with PLC handshaking",
+    title: "Yaskawa Motoman Multi-Robot Production Cell",
+    image: "/img/industries/yaskawa-motoman-line.jpg",
+    spec: "Synchronized Yaskawa Motoman 6-axis industrial robotic arms inside safety-interlocked manufacturing cells",
   },
   {
     code: "CELL-02",
-    title: "Automated Automotive Assembly & Welding",
-    image: "/img/industries/i10.jpg",
-    spec: "IATF 16949 precision multi-station assembly, torque & weld cells",
+    title: "Yaskawa Motoman Automated Welding & Assembly",
+    image: "/img/industries/yaskawa-motoman-cell.jpg",
+    spec: "High-precision multi-arm Yaskawa Motoman robotic welding and automotive assembly lines",
   },
   {
     code: "CELL-03",
-    title: "Machine Tending & Cobot Collaboration",
-    image: "/img/industries/i23.jpg",
-    spec: "ISO 10218 safety-rated collaborative robotics & vision guidance",
+    title: "Dual-Arm Yaskawa Motoman & Cobot Collaboration",
+    image: "/img/industries/yaskawa-motoman-sda10.jpg",
+    spec: "ISO 10218 safety-rated dual-arm robotic tending, vision guidance & controller integration",
   },
   {
     code: "CELL-04",

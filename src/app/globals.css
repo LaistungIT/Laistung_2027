@@ -18,13 +18,14 @@
 html {
   scroll-behavior: smooth;
   background-color: #000000;
+  overflow-x: clip;
 }
 
 body {
   background-color: #000000;
   color: #ffffff;
   font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
-  overflow-x: hidden;
+  overflow-x: clip;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -116,6 +117,28 @@ h1, h2, h3, h4, h5, h6, .font-display {
   background: #ffffff;
 }
 
+/* Window-focus highlight & away-blur scroll transitions */
+.scroll-focus-card {
+  filter: blur(var(--card-blur, 4px));
+  opacity: var(--card-opacity, 0.35);
+  transform: scale(var(--card-scale, 0.95));
+  will-change: filter, opacity, transform;
+}
+
+.scroll-focus-card:hover,
+.scroll-focus-card:focus-visible {
+  filter: blur(0px) !important;
+  opacity: 1 !important;
+  transform: scale(1) !important;
+}
+
+.scroll-focus-label {
+  filter: blur(var(--label-blur, 4px));
+  opacity: var(--label-opacity, 0.2);
+  transform: scale(var(--label-scale, 0.94));
+  will-change: filter, opacity, transform;
+}
+
 /* Reduced motion safety */
 @media (prefers-reduced-motion: reduce) {
   html {
@@ -124,5 +147,11 @@ h1, h2, h3, h4, h5, h6, .font-display {
   .animate-marquee,
   .animate-marquee-reverse {
     animation: none !important;
+  }
+  .scroll-focus-card,
+  .scroll-focus-label {
+    filter: none !important;
+    opacity: 1 !important;
+    transform: none !important;
   }
 }
