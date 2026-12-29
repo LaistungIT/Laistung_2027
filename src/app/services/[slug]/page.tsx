@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ArrowRight, CheckCircle2, Cpu, MapPin } from "lucide-react";
+import { ArrowLeft, ArrowRight, CheckCircle2, Cpu, ExternalLink, MapPin } from "lucide-react";
 import { SERVICES } from "@/data/services";
 import { PROJECTS } from "@/data/projects";
+import { COGNIDEL_PARTNER, EXPERIENCE_CENTER } from "@/data/experienceCenter";
 import { SITE_META } from "@/data/site";
 import { ServiceInteractiveLayout } from "@/components/services/ServiceInteractiveLayout";
 import { MaskImageReveal, Reveal } from "@/components/motion/MotionPrimitives";
@@ -243,6 +244,98 @@ export default async function ServiceDetailPage({
                     </div>
                   </Link>
                 ))}
+              </div>
+            </div>
+          )}
+
+          {service.slug === "training" && (
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+              {/* Cognidel Partner Company Card with Logo Link */}
+              <div className="p-7 rounded-2xl border border-white/20 bg-[#0a0a0a] flex flex-col justify-between gap-6">
+                <div className="space-y-4">
+                  <div className="flex flex-wrap items-center justify-between gap-3">
+                    <span className="text-xs font-mono uppercase tracking-widest text-neutral-400">
+                      Partner Training Company
+                    </span>
+                    <a
+                      href={COGNIDEL_PARTNER.websiteUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="px-3.5 py-2 rounded-lg bg-black border border-white/20 hover:border-white transition-colors inline-flex items-center gap-2"
+                    >
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img
+                        src={COGNIDEL_PARTNER.logo}
+                        alt="Cognidel Academy"
+                        className="h-6 w-auto object-contain"
+                      />
+                      <ExternalLink className="w-3.5 h-3.5 text-neutral-400" />
+                    </a>
+                  </div>
+                  <h3 className="text-2xl font-bold text-white">
+                    {COGNIDEL_PARTNER.name}
+                  </h3>
+                  <p className="text-sm text-neutral-300 leading-relaxed">
+                    {COGNIDEL_PARTNER.summary}
+                  </p>
+                </div>
+                <div className="flex flex-wrap gap-3 pt-2 border-t border-white/10">
+                  <a
+                    href={COGNIDEL_PARTNER.websiteUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-white text-black hover:bg-neutral-200 text-xs font-semibold transition-colors"
+                  >
+                    <span>Visit cognidel.com</span>
+                    <ExternalLink className="w-3.5 h-3.5" />
+                  </a>
+                  <Link
+                    href="/laistung-academy"
+                    className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-black border border-white/25 text-white hover:border-white text-xs font-semibold transition-colors"
+                  >
+                    <span>Explore Diploma Tracks</span>
+                    <ArrowRight className="w-3.5 h-3.5" />
+                  </Link>
+                </div>
+              </div>
+
+              {/* NU-LAISTUNG Experience Centre Oman Collaboration Card */}
+              <div className="p-7 rounded-2xl border border-white/20 bg-[#0a0a0a] flex flex-col justify-between gap-6">
+                <div className="space-y-4">
+                  <div className="flex flex-wrap items-center justify-between gap-3">
+                    <span className="text-xs font-mono uppercase tracking-widest text-neutral-400">
+                      Oman Collaboration Centre
+                    </span>
+                    <a
+                      href={EXPERIENCE_CENTER.nuWebsite}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="px-3 py-1.5 rounded-lg bg-white hover:opacity-90 transition-opacity"
+                    >
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img
+                        src={EXPERIENCE_CENTER.nuLogo}
+                        alt="National University Oman"
+                        className="h-6 w-auto object-contain"
+                      />
+                    </a>
+                  </div>
+                  <h3 className="text-2xl font-bold text-white">
+                    {EXPERIENCE_CENTER.title}
+                  </h3>
+                  <p className="text-sm text-neutral-300 leading-relaxed">
+                    {EXPERIENCE_CENTER.collaboration.description}
+                  </p>
+                </div>
+                <div className="flex flex-wrap gap-3 pt-2 border-t border-white/10">
+                  <Link
+                    href="/experience-center"
+                    className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-white text-black hover:bg-neutral-200 text-xs font-semibold transition-colors"
+                  >
+                    <span>Explore Oman Experience Centre</span>
+                    <ArrowRight className="w-3.5 h-3.5" />
+                  </Link>
+                </div>
               </div>
             </div>
           )}

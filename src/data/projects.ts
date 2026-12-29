@@ -679,12 +679,17 @@ export const PROJECTS: ProjectCaseStudy[] = [
     status: "Structured Case Study (Editable Template)",
     isAuthenticPhotography: false,
     imageAttributionNote:
-      "Illustrative enterprise command platform visual; internal screenshots can be uploaded via CMS.",
-    heroImage: "/img/illustrative/digital-platform.jpg",
+      "Illustrative Laistung HR smart attendance check-in & enterprise operations visual; internal screenshots can be updated via CMS.",
+    heroImage: "/img/projects/laistung-hr-attendance-scanner.jpg",
     gallery: [
       {
-        src: "/img/illustrative/digital-platform.jpg",
-        caption: "Illustrative Enterprise Platform Visual",
+        src: "/img/projects/laistung-hr-attendance-scanner.jpg",
+        caption: "Illustrative Laistung HR Smart Attendance Check-In Visual",
+        isAuthentic: false,
+      },
+      {
+        src: "/img/projects/laistung-hr-dashboard.jpg",
+        caption: "Illustrative Laistung HR Attendance & Project Management Visual",
         isAuthentic: false,
       },
     ],
@@ -748,12 +753,12 @@ export const PROJECTS: ProjectCaseStudy[] = [
     status: "Structured Case Study (Editable Template)",
     isAuthenticPhotography: false,
     imageAttributionNote:
-      "Illustrative enterprise software visual; approved client visuals pending publication clearance.",
-    heroImage: "/img/services/serv18.jpg",
+      "Illustrative UK institutional & LMS software workspace visual; approved client visuals pending publication clearance.",
+    heroImage: "/img/projects/uk-lms-dashboard.jpg",
     gallery: [
       {
-        src: "/img/services/serv18.jpg",
-        caption: "Illustrative Enterprise Software Visual",
+        src: "/img/projects/uk-lms-dashboard.jpg",
+        caption: "Illustrative UK Institutional & LMS Software Workspace Visual",
         isAuthentic: false,
       },
     ],
