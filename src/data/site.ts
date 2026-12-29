@@ -46,7 +46,7 @@ export const SITE_META = {
   emails: {
     info: "info@laistung.com",
     sales: "sales@laistung.com",
-    careers: "careers@laistung.com",
+    careers: "hr@laistung.com",
   },
   ogImage: "/img/images/og-laistung.jpg",
   logoWhite: "/img/logo/logo.svg",

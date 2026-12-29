@@ -19,12 +19,12 @@ const SIDE_LABELS: Record<string, string> = {
 };
 
 const TIMELINE_MEDIA: Record<string, string> = {
-  clients: "/img/gallery/gal3.jpg",
-  employees: "/img/gallery/gal1.jpg",
-  countries: "/img/home/global-terminal.jpg",
-  industry4: "/img/industries/yaskawa-motoman-line.jpg",
-  projects: "/img/home/refinery-night.jpg",
-  experience: "/img/home/plc-cabinet.jpg",
+  clients: "/img/home/news-commissioning.jpg",
+  employees: "/img/home/careers-team.jpg",
+  countries: "/img/home/global-projects.jpg",
+  industry4: "/img/home/vision-robotics.jpg",
+  projects: "/img/home/industries-overview.jpg",
+  experience: "/img/home/turnkey-integration.jpg",
 };
 
 export function HomeJourneyTimelineSection() {

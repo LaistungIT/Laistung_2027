@@ -52,7 +52,7 @@ const HOME_TOPICS: HomeTopic[] = [
     title: "Turnkey System Integration",
     intro:
       "End-to-end engineering from conceptual design and custom machine building to commissioning and lifecycle support.",
-    image: "/img/home/plc-cabinet.jpg",
+    image: "/img/home/turnkey-integration.jpg",
     href: "/about",
     ctaLabel: "Explore About Us",
     modalSubtitle: "Creating an Impact — System Integration & Custom Machine Building",
@@ -68,7 +68,7 @@ const HOME_TOPICS: HomeTopic[] = [
     title: "Industries We Serve",
     intro:
       "Tailored automation across Pharma, Food & Beverage, Oil & Gas, Automotive, Robotics, Logistics, Energy & Mining.",
-    image: "/img/home/refinery-night.jpg",
+    image: "/img/home/industries-overview.jpg",
     href: "/industries",
     ctaLabel: "View All 8 Industries",
     modalSubtitle: "Global Industrial Sector Expertise",
@@ -83,7 +83,7 @@ const HOME_TOPICS: HomeTopic[] = [
     title: "Solutions & Services",
     intro:
       "Design Engineering, Industrial Automation, Qualification & Validation, Digitalization, System Engineering & Training.",
-    image: "/img/home/plc-commissioning.jpg",
+    image: "/img/home/automation-services.jpg",
     href: "/services",
     ctaLabel: "Explore All Services",
     modalSubtitle: "Multidisciplinary Engineering Capabilities",
@@ -98,7 +98,7 @@ const HOME_TOPICS: HomeTopic[] = [
     title: "Global Engineering Projects",
     intro:
       "Proven delivery across Ain Dubai, Muscat & Salalah International Airports, and enterprise digital platforms.",
-    image: "/img/gallery/gal3.jpg",
+    image: "/img/home/global-projects.jpg",
     href: "/projects",
     ctaLabel: "View Projects Portfolio",
     modalSubtitle: "Real-World Industrial & Infrastructure Delivery",
@@ -115,7 +115,7 @@ const HOME_TOPICS: HomeTopic[] = [
     title: "Laistung Experience Center",
     intro:
       "Laistung × National University hub bridging industrial automation, robotics, PLC/SCADA, and engineering education.",
-    image: "/img/illustrative/experience-center-concept.jpg",
+    image: "/img/home/experience-center.jpg",
     href: "/experience-center",
     ctaLabel: "Visit Experience Center",
     modalSubtitle: EXPERIENCE_CENTER.subheading,
@@ -131,7 +131,7 @@ const HOME_TOPICS: HomeTopic[] = [
     title: "Vision, Mission & Why Laistung",
     intro:
       "Guided by Expertise, Customization, Innovation, Reliability, and Support for sustainable industrial growth.",
-    image: "/img/home/kuka-assembly.jpg",
+    image: "/img/home/vision-robotics.jpg",
     href: "/about",
     ctaLabel: "Read Our Principles",
     modalSubtitle: VISION_MISSION.heading,
@@ -145,7 +145,7 @@ const HOME_TOPICS: HomeTopic[] = [
     title: "Recent News & Events",
     intro:
       "Latest project updates from Ain Dubai, Muscat Airport Fuel & Lighting upgrades, and Salalah Airport commissioning.",
-    image: "/img/gallery/ain-dubai-site-dubai1.jpg",
+    image: "/img/home/news-commissioning.jpg",
     href: "/news",
     ctaLabel: "Read News & Insights",
     modalSubtitle: "Community Updates & Project Milestones",
@@ -160,7 +160,7 @@ const HOME_TOPICS: HomeTopic[] = [
     title: "Careers & Global Offices",
     intro:
       "45+ specialists operating across the United Kingdom, UAE, Oman, and India—join the Laistung engineering family.",
-    image: "/img/gallery/gal1.jpg",
+    image: "/img/home/careers-team.jpg",
     href: "/careers",
     ctaLabel: "Explore Careers",
     modalSubtitle: "Global Footprint & Engineering Opportunities",
